@@ -1,0 +1,25 @@
+name,mode,threshold,f1,average_precision,features
+hist_all_seg0,global,0.20067752861938515,0.4097748886481281,0.38032257120697777,age|balance|pdays|previous|job|marital|education|default|housing|loan|poutcome
+hist_all_seg0,group,"(0.20075070120774705, 0.19023718793043143)",0.4104156712852365,0.38032257120697777,age|balance|pdays|previous|job|marital|education|default|housing|loan|poutcome
+drop_age,global,0.1820760617202301,0.3811971303137381,0.37051965069360804,balance|pdays|previous|job|marital|education|default|housing|loan|poutcome
+drop_age,group,"(0.1820760617202301, 0.25017542876214915)",0.382389093753492,0.37051965069360804,balance|pdays|previous|job|marital|education|default|housing|loan|poutcome
+drop_balance,global,0.21595840653989903,0.4048421315362536,0.37388846112126073,age|pdays|previous|job|marital|education|default|housing|loan|poutcome
+drop_balance,group,"(0.21452748191495544, 0.17121319177492159)",0.40690237721732836,0.37388846112126073,age|pdays|previous|job|marital|education|default|housing|loan|poutcome
+drop_pdays,global,0.2175544353553542,0.39945143997007854,0.36550999343455537,age|balance|previous|job|marital|education|default|housing|loan|poutcome
+drop_pdays,group,"(0.2111420880688453, 0.23354946272519397)",0.40065065065065064,0.36550999343455537,age|balance|previous|job|marital|education|default|housing|loan|poutcome
+drop_previous,global,0.2058022185975903,0.40990438833047316,0.38127880981148,age|balance|pdays|job|marital|education|default|housing|loan|poutcome
+drop_previous,group,"(0.2058022185975903, 0.21882941468093034)",0.41023106388236746,0.38127880981148,age|balance|pdays|job|marital|education|default|housing|loan|poutcome
+drop_job,global,0.19215576960263148,0.40793669540569266,0.3800032463761347,age|balance|pdays|previous|marital|education|default|housing|loan|poutcome
+drop_job,group,"(0.2192446585533266, 0.1718261664197372)",0.41033067825247405,0.3800032463761347,age|balance|pdays|previous|marital|education|default|housing|loan|poutcome
+drop_marital,global,0.21994152840346665,0.40949255238576115,0.37975083189639436,age|balance|pdays|previous|job|education|default|housing|loan|poutcome
+drop_marital,group,"(0.21655968121571956, 0.2299726851925327)",0.4104185105575926,0.37975083189639436,age|balance|pdays|previous|job|education|default|housing|loan|poutcome
+drop_education,global,0.20977452787228032,0.40907409690543706,0.38135513509005553,age|balance|pdays|previous|job|marital|default|housing|loan|poutcome
+drop_education,group,"(0.21045200918958998, 0.203724947564249)",0.4095881991395206,0.38135513509005553,age|balance|pdays|previous|job|marital|default|housing|loan|poutcome
+drop_default,global,0.21358656540763576,0.4090459713297084,0.3806770114802665,age|balance|pdays|previous|job|marital|education|housing|loan|poutcome
+drop_default,group,"(0.21358656540763576, 0.17561625411579507)",0.4104352007694157,0.3806770114802665,age|balance|pdays|previous|job|marital|education|housing|loan|poutcome
+drop_housing,global,0.20519567699732616,0.3900691067315076,0.3674366655292273,age|balance|pdays|previous|job|marital|education|default|loan|poutcome
+drop_housing,group,"(0.20519567699732616, 0.16673295043228803)",0.3908923076923077,0.3674366655292273,age|balance|pdays|previous|job|marital|education|default|loan|poutcome
+drop_loan,global,0.20893462877192093,0.40613120784794604,0.37810417018936593,age|balance|pdays|previous|job|marital|education|default|housing|poutcome
+drop_loan,group,"(0.2219801792202673, 0.1813518824790214)",0.4067962351790735,0.37810417018936593,age|balance|pdays|previous|job|marital|education|default|housing|poutcome
+drop_poutcome,global,0.19111781617666815,0.39490302210193956,0.33481502077887404,age|balance|pdays|previous|job|marital|education|default|housing|loan
+drop_poutcome,group,"(0.21271749022647446, 0.18069973781192733)",0.39533271719038815,0.33481502077887404,age|balance|pdays|previous|job|marital|education|default|housing|loan

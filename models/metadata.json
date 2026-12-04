@@ -1,0 +1,31 @@
+{
+  "selected_model": "random_forest_tuned",
+  "threshold": 0.245174831007132,
+  "validation_f1_at_selected_threshold": 0.41157894736842104,
+  "validation_average_precision": 0.39108404325483476,
+  "selection": "Highest positive-class validation F1 after per-model threshold optimization; ties by average precision.",
+  "quick_mode": false,
+  "features": [
+    "age",
+    "balance",
+    "pdays",
+    "previous",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "poutcome"
+  ],
+  "model_names": [
+    "dummy",
+    "logistic",
+    "logistic_weighted",
+    "random_forest",
+    "random_forest_weighted",
+    "random_forest_tuned",
+    "selected_optimized"
+  ],
+  "seed": 42
+}

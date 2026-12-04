@@ -1,0 +1,35 @@
+{
+  "selected": {
+    "name": "blend_cat_all_seg0_cat_top9_seg0_0.75",
+    "mode": "group",
+    "threshold": [
+      0.18220415738504928,
+      0.20142135491838242
+    ],
+    "f1": 0.4137189292543021,
+    "average_precision": 0.3829231509597067,
+    "features": ""
+  },
+  "spec": {
+    "members": [
+      "cat_all_seg0",
+      "cat_top9_seg0"
+    ],
+    "weight": 0.75
+  },
+  "rank": [
+    "poutcome",
+    "age",
+    "housing",
+    "pdays",
+    "balance",
+    "loan",
+    "job",
+    "marital",
+    "previous",
+    "education",
+    "default"
+  ],
+  "quick": false,
+  "note": "OOF search and rank reuse training folds, hence selection scores optimistic; validation previously inspected, development-only. No new original features."
+}

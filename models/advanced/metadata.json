@@ -1,0 +1,75 @@
+{
+  "selected": "blend_cat_6_lgb_3_0.75_0.25",
+  "members": [
+    "cat_6",
+    "lgb_3"
+  ],
+  "weights": [
+    0.75,
+    0.25
+  ],
+  "threshold": 0.19790455008823285,
+  "training_oof": {
+    "threshold": 0.19790455008823285,
+    "f1": 0.4122732253744064,
+    "average_precision": 0.3843244774266713,
+    "f1_at_half": 0.28311011904761907
+  },
+  "folds": 4,
+  "quick_mode": false,
+  "seed": 42,
+  "features": [
+    "age",
+    "balance",
+    "pdays",
+    "previous",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "poutcome"
+  ],
+  "candidates_attempted": 32,
+  "candidates_succeeded": 32,
+  "optional_missing": [],
+  "failed_candidates": [],
+  "model_names": [
+    "catboost_cv",
+    "extra_trees_cv",
+    "hist_gradient_cv",
+    "lightgbm_cv",
+    "logistic_cv",
+    "random_forest_cv",
+    "xgboost_cv",
+    "logistic_baseline",
+    "best_blend",
+    "selected_optimized"
+  ],
+  "selection": "Maximum training OOF positive F1; AP breaks ties; threshold and sigmoid calibration fitted on training OOF. OOF selection scores optimistic. V1 validation previously viewed.",
+  "source_audit": {
+    "raw_rows": 45211,
+    "clean_rows": 45211,
+    "train_rows": 36168,
+    "validation_rows": 9043,
+    "train_positive_rate": 0.11698186241981863,
+    "validation_positive_rate": 0.11699657193409267,
+    "features": [
+      "age",
+      "balance",
+      "pdays",
+      "previous",
+      "job",
+      "marital",
+      "education",
+      "default",
+      "housing",
+      "loan",
+      "poutcome"
+    ],
+    "matching_feature_profiles_across_split": 372,
+    "source_sha256": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d",
+    "note": "Same V1 split; no customer IDs or dates available to verify customer-level or temporal independence. Previously viewed validation is development-only."
+  }
+}

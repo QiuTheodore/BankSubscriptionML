@@ -1,0 +1,24 @@
+{
+  "raw_rows": 45211,
+  "clean_rows": 45211,
+  "train_rows": 36168,
+  "validation_rows": 9043,
+  "train_positive_rate": 0.11698186241981863,
+  "validation_positive_rate": 0.11699657193409267,
+  "features": [
+    "age",
+    "balance",
+    "pdays",
+    "previous",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "poutcome"
+  ],
+  "matching_feature_profiles_across_split": 372,
+  "source_sha256": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d",
+  "note": "Same V1 split; no customer IDs or dates available to verify customer-level or temporal independence. Previously viewed validation is development-only."
+}

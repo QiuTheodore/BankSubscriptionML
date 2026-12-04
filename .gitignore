@@ -1,0 +1,38 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE and system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Trained models
+*.joblib
+*.pkl
+*.cbm
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+data/external/*
+!data/external/schema_example.csv
+!data/external/predict_example.csv
+!data/external/provenance.template.json
+
+# Large data archives
+*.dta
+*.zip
+
+# Detailed per-record predictions
+results/**/predictions.csv
+results/**/scf_predictions.csv
+results/**/selected_oof.csv
+results/**/selected_training_oof.csv
+
+# Logs and secrets
+*.log
+.env
+.streamlit/secrets.toml

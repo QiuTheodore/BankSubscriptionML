@@ -1,0 +1,2 @@
+age,balance,pdays,previous,job,marital,education,default,housing,loan,poutcome
+35,1000,-1,0,technician,married,secondary,no,yes,no,unknown

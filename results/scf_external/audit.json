@@ -1,0 +1,44 @@
+{
+  "raw_rows": 19285,
+  "households": 3857,
+  "eligible_per_implicate": {
+    "1": 3140,
+    "2": 3141,
+    "3": 3141,
+    "4": 3140,
+    "5": 3140
+  },
+  "unmapped_feature_counts_across_implicates": {
+    "age": 0,
+    "marital": 1145,
+    "education": 0,
+    "housing": 0
+  },
+  "retained_per_implicate": {
+    "1": 2911,
+    "2": 2912,
+    "3": 2912,
+    "4": 2911,
+    "5": 2911
+  },
+  "positive_per_implicate": {
+    "1": 314,
+    "2": 315,
+    "3": 316,
+    "4": 316,
+    "5": 314
+  },
+  "selected_model": "random_forest",
+  "features": [
+    "age",
+    "marital",
+    "education",
+    "housing"
+  ],
+  "source": "https://www.federalreserve.gov/econres/scf_2009p.htm",
+  "codebook": "https://www.federalreserve.gov/econres/files/codebk2009p.txt",
+  "target": "2007 non-holder to 2009 holder; not campaign response",
+  "primary_implicate": 1,
+  "survey_weights_used": false,
+  "note": "Unweighted exploratory cross-domain analysis. Implicates are evaluated separately; their range is sensitivity, not a confidence interval. Household-level proxies and population differences remain."
+}

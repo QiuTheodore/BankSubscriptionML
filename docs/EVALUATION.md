@@ -1,0 +1,7 @@
+# Evaluation protocol
+
+Report positive-class precision, recall, F1, and PR-AUC. The pipeline saves both trapezoidal area under the PR curve (`pr_auc_trapezoid`) and average precision (`average_precision`), which are different summaries. The preliminary F1 target is 0.50, not a guaranteed outcome. Also report contact rate, class prevalence, accuracy, confusion counts and Brier score. Use the same frozen models and thresholds for all external predictions. Do not repeatedly tune based on the final test set.
+
+Paired class-stratified bootstrap: resample positive and negative observations separately, with replacement, and evaluate both models on the same rows. Report the difference (candidate minus logistic baseline) and percentile 95% intervals; a difference interval excluding zero is evidence of a difference under the sampling assumptions, not a guarantee. Intervals are not multiplicity-adjusted. Validation intervals are exploratory because the model and threshold were selected on validation. Synthetic results are software diagnostics only. External intervals assume independent rows, representative sampling, and reliable labels; small, biased or clustered samples undermine inference.
+
+The course requires a report and a 5–6 minute video. Use the official report template; add acknowledgements, contributions, code link and data link or confidential data description. The course prohibits AI-generated slides or video, so prepare those yourself. Disclose applicable AI assistance according to course policy; confirm any unclear rules with course staff.

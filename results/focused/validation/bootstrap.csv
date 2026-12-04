@@ -1,0 +1,11 @@
+baseline,candidate,metric,delta,ci_low,ci_high,excludes_zero,note
+logistic_optimized,selected,f1,0.048330256618973555,0.03080992140898027,0.06496804071107228,True,"Exploratory, unadjusted; assumes independent rows"
+logistic_optimized,selected,average_precision,0.04378611008213801,0.028920144912655252,0.05681467679959029,True,"Exploratory, unadjusted; assumes independent rows"
+logistic_default,selected,f1,0.1498742544142626,0.12180879540258094,0.17904918110464427,True,"Exploratory, unadjusted; assumes independent rows"
+logistic_default,selected,average_precision,0.04378611008213801,0.029051517197335112,0.05711376241002414,True,"Exploratory, unadjusted; assumes independent rows"
+random_forest,selected,f1,0.13356627268282867,0.1061772094353477,0.16281697619931307,True,"Exploratory, unadjusted; assumes independent rows"
+random_forest,selected,average_precision,-0.001583941093514396,-0.01039772937370598,0.007788398326096812,False,"Exploratory, unadjusted; assumes independent rows"
+v1_reference,selected,f1,0.005569414866646416,-0.008190043568741503,0.018695562106903086,False,"Exploratory, unadjusted; assumes independent rows"
+v1_reference,selected,average_precision,-0.00044484859663301846,-0.009056404345414968,0.008083804691471352,False,"Exploratory, unadjusted; assumes independent rows"
+v2_reference,selected,f1,0.0009690250030986447,-0.008877815115889257,0.010215213998564896,False,"Exploratory, unadjusted; assumes independent rows"
+v2_reference,selected,average_precision,-0.004811183684217013,-0.010163193951324487,0.0005400501499516565,False,"Exploratory, unadjusted; assumes independent rows"
